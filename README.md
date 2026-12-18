@@ -5,7 +5,7 @@ SLC expression data and scripts for feature annotation
 
 If you use this software in your research, please cite the associated publication:
 
-(citation tbd)
+Shrestha et al. Insights into the production of human Solute Carrier (SLC) proteins through a systematic expression and purification screen. bioRxiv https://doi.org/tbd
 
 ## License
 
